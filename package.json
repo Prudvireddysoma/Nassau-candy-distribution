@@ -1,0 +1,32 @@
+{
+  "name": "nassau-candy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A complete Node.js API project for Nassau Candy.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --runInBand",
+    "info": "echo \"Nassau Candy API Project\" && echo \"Version: 0.1.0\" && echo \"Port: 3000\" && echo \"Available commands: npm start, npm run dev, npm test, npm run info\"",
+    "check": "npm test && npm run info"
+  },
+  "keywords": ["nassau", "candy", "nodejs", "express"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.6.1",
+    "nodemon": "^3.0.1",
+    "supertest": "^6.3.3"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
